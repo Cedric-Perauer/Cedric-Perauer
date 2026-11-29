@@ -1,17 +1,17 @@
 {
   "username": "Cedric-Perauer",
-  "generated_at": "2026-11-28T12:58:05Z",
+  "generated_at": "2026-11-29T13:22:29Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 2529,
-  "active_days": 288,
-  "avg_per_active_day": 8.8,
+  "total_contributions": 2543,
+  "active_days": 285,
+  "avg_per_active_day": 8.9,
   "current_streak": {
-    "length": 22,
+    "length": 24,
     "start": "2026-11-06",
-    "end": "2026-11-27"
+    "end": "2026-11-29"
   },
   "longest_streak": {
     "length": 25,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 6
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 1210
+      "total": 1230
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 1
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 1
-    },
-    {
-      "date": "2025-11-26",
-      "count": 1
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 2
-    },
-    {
-      "date": "2025-11-29",
-      "count": 1
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0
+      "count": 15
+    },
+    {
+      "date": "2026-11-29",
+      "count": 5
     }
   ]
 }
